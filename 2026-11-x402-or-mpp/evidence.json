@@ -1,0 +1,14 @@
+{
+  "experiment": "One API route accepting both x402 and MPP",
+  "article": "https://smartylabs.io/blog/x402-or-mpp-you-dont-have-to-choose",
+  "date_utc": "2026-11-23",
+  "buyer": "0xC9150E9451A8Ce82D9224A8f2cb42e01cD833Dd5",
+  "seller": "0x6a1DD1E394976f17d05dA93c564F0c094d2991d2",
+  "transactions": [
+    { "id": 1, "protocol": "x402", "scheme": "exact", "server": "server-x402-wrapped.mjs", "client": "pay-x402.mjs", "network": "base-sepolia", "chain_id": 84532, "asset": "USDC", "amount": "0.01", "tx": "0xdec49fcd45007a3390acfee1e1731827152c26ddec2c41fc252e8d2ad2e8be90" },
+    { "id": 2, "protocol": "x402", "scheme": "exact", "server": "server-mppx-native.mjs", "client": "pay-x402.mjs", "network": "base-sepolia", "chain_id": 84532, "asset": "USDC", "amount": "0.01", "tx": "0x680c1952cde7c971f455907b6cbb3997a1658292b3d7fb959145f17502f73e08" },
+    { "id": 3, "protocol": "MPP", "scheme": "evm.charge", "server": "server-x402-wrapped.mjs", "client": "pay-mpp-base.mjs", "network": "base-sepolia", "chain_id": 84532, "asset": "USDC", "amount": "0.01", "tx": "0xb2cc6d8d2235b1eb375b89e35540c49cadcbad1b0a7b4f3b5d4fd2e3fec68151" },
+    { "id": 4, "protocol": "MPP", "scheme": "evm.charge", "server": "server-mppx-native.mjs", "client": "pay-mpp-base.mjs", "network": "base-sepolia", "chain_id": 84532, "asset": "USDC", "amount": "0.01", "tx": "0x8cc95bf42de6b1f2aaec7336e914d4e4b6c44a798880460d8698dff28a270250" },
+    { "id": 5, "protocol": "MPP", "scheme": "tempo.charge", "server": "server-mppx-native.mjs", "client": "pay-mpp-tempo.mjs", "network": "tempo-testnet", "chain_id": 42431, "asset": "OUSD", "amount": "0.01", "tx": "0xa7bb6088a72a297d7b9dd534528c0e8c466f5094cde20a0634b0ca02b3e66fbe" }
+  ]
+}

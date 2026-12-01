@@ -1,0 +1,23 @@
+{
+  "name": "2026-11-x402-or-mpp",
+  "private": true,
+  "type": "module",
+  "description": "One API route that accepts both x402 and MPP payments, tested on Base Sepolia and Tempo testnet.",
+  "scripts": {
+    "server:wrapped": "node --env-file=.env server-x402-wrapped.mjs",
+    "server:native": "node --env-file=.env server-mppx-native.mjs",
+    "pay:x402": "node --env-file=.env pay-x402.mjs",
+    "pay:mpp-base": "node --env-file=.env pay-mpp-base.mjs",
+    "pay:mpp-tempo": "node --env-file=.env pay-mpp-tempo.mjs",
+    "verify": "node verify-onchain.mjs"
+  },
+  "dependencies": {
+    "@x402/core": "2.32.0",
+    "@x402/evm": "2.32.0",
+    "@x402/express": "2.32.0",
+    "@x402/fetch": "2.32.0",
+    "express": "5.3.0",
+    "mppx": "0.21.1",
+    "viem": "2.58.4"
+  }
+}
