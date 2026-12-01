@@ -29,3 +29,7 @@ Each experiment is a self-contained folder named `YYYY-MM-<topic>`. It holds:
 - **Dated and versioned.** Libraries in this space change fast. Each experiment records the date it
   ran and the exact package versions, so a different result today may simply mean a newer release.
 - **Evidence over claims.** If something didn't work or wasn't tested, the folder says so.
+
+## License
+
+[MIT](./LICENSE). Use the code freely, including commercially.
